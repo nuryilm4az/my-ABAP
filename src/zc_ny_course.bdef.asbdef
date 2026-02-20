@@ -1,0 +1,22 @@
+projection;
+//strict ( 2 );
+
+define behavior for ZC_NY_COURSE alias Course
+{
+
+  use create;
+  use update;
+  use delete;
+
+  use association _Modules { create; }
+}
+
+define behavior for ZC_NY_MODULE alias Module
+{
+
+  use update;
+  use delete;
+
+  use association _Course;
+  use association _Instructor;
+}

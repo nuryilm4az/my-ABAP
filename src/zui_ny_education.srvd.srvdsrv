@@ -1,0 +1,6 @@
+@EndUserText.label: 'NY Education - RAP Service'
+define service ZUI_NY_EDUCATION {
+  expose ZC_NY_COURSE     as Courses;
+  expose ZC_NY_MODULE     as Modules;
+  expose ZC_NY_INSTRUCTOR as Instructor;
+}

@@ -1,0 +1,13 @@
+managed implementation in class zbp_c_course unique;
+strict ( 2 );
+
+define behavior for ZC_COURSE //alias <alias_name>
+persistent table zcourse
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create;
+  update;
+  delete;
+}

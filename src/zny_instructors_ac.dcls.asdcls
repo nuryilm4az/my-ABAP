@@ -1,0 +1,7 @@
+@EndUserText.label: 'Instructors Access Contorl'
+@MappingRole: true
+define role ZNY_INSTRUCTORS_AC {
+  grant select on ZI_NY_INSTRUCTOR
+    where ( 1 = 1 );
+                        
+}

@@ -1,0 +1,47 @@
+managed;
+
+//strict ( 2 );
+
+define behavior for ZI_NY_COURSE alias Courses
+implementation in class zbp_i_ny_course unique
+persistent table zcourse
+lock master
+//authorization master ( instance )
+{
+
+  create;
+  update;
+  delete;
+
+
+  association _Modules { create; }
+
+  mapping for zcourse
+  {
+    CourseId   = courseid;
+    CourseName = coursename;
+  }
+}
+
+define behavior for ZI_NY_MODULE alias Modules
+persistent table zmodule
+lock dependent by _Course
+//authorization dependent by _Course
+{
+  update;
+  delete;
+
+  field ( readonly ) CourseId;
+
+  association _Course;
+  association _Instructor;
+
+  mapping for zmodule
+  {
+    ModuleId     = moduleid;
+    CourseId     = courseid;
+    ModuleName   = modulename;
+    Description  = description;
+    InstructorId = instructorid;
+  }
+}

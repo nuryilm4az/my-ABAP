@@ -1,0 +1,15 @@
+@Metadata.layer: #CORE
+
+annotate view ZC_NY_COURSE with
+{
+  @UI.facet: [
+    { id: 'CourseMain', type: #IDENTIFICATION_REFERENCE, label: 'Course', position: 10 },
+    { id: 'ModulesList', type: #LINEITEM_REFERENCE, label: 'Modules', position: 20, targetElement: '_Modules' }
+  ]
+
+  @UI.identification: [{ position: 10 }]
+  CourseId;
+
+  @UI.identification: [{ position: 20 }]
+  CourseName;
+}

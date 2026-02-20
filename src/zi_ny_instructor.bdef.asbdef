@@ -1,0 +1,18 @@
+managed implementation in class zbp_i_ny_instructor unique;
+strict ( 2 );
+
+define behavior for ZI_NY_INSTRUCTOR alias Instructor
+  persistent table zinstructor
+  lock master
+  authorization master ( instance )
+{
+  create;
+  update;
+  delete;
+
+  mapping for zinstructor
+  {
+    InstructorId   = instructorid;
+    InstructorName = instructorname;
+  }
+}

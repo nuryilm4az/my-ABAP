@@ -1,0 +1,30 @@
+@Metadata.layer: #CORE
+annotate view ZC_NY_MODULE with
+{
+  @UI.facet: [
+    { id: 'ModuleID', type: #IDENTIFICATION_REFERENCE, label: 'Module', position: 10 }
+  ]
+
+  @UI: { lineItem:       [ { position: 10 } ],
+       identification: [ { position: 10 } ] }
+  ModuleId;
+
+  @Consumption.valueHelpDefinition: [{
+    entity: { name: 'ZI_NY_COURSE', element: 'CourseId' }
+  }]
+  @UI.identification: [{ position: 20 }]
+  CourseId;
+
+  @UI: { lineItem:       [ { position: 30 } ],
+       identification: [ { position: 30 } ] }
+  ModuleName;
+
+  @UI.identification: [{ position: 80 }]
+  Description;
+
+@Consumption.valueHelpDefinition: [{
+    entity: { name: 'ZI_NY_INSTRUCTOR', element: 'InstructorId' }
+  }]
+  @UI.identification: [{ position: 90 }]
+  InstructorId;
+}

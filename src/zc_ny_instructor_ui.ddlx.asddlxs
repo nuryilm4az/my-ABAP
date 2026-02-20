@@ -1,0 +1,14 @@
+@Metadata.layer: #CORE
+annotate view ZC_NY_INSTRUCTOR with
+{
+  @UI.facet: [
+    { id: 'InstructorMain', type: #IDENTIFICATION_REFERENCE, label: 'Instructor', position: 10 }
+  ]
+
+  @UI.identification: [{ position: 10 }]
+  InstructorId;
+
+  @UI.identification: [{ position: 20 }]
+  InstructorName;
+
+}
